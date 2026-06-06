@@ -1,0 +1,13 @@
+﻿Metrik,Değer
+Precision,0.8942
+Recall,0.8463
+F1-Score,0.8696
+mAP50,0.8984
+mAP50-95,0.6570
+
+Sınıf,Precision,Recall,F1-Score,mAP50
+Open Eye,0.9240,0.9491,0.9364,0.9787
+Closed Eye,0.8233,0.7377,0.7782,0.8459
+Cigarette,0.8381,0.7461,0.7895,0.7703
+Phone,0.9520,0.9354,0.9436,0.9684
+Seatbelt,0.9333,0.8630,0.8968,0.9288
