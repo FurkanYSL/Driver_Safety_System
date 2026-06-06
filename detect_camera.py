@@ -1,10 +1,3 @@
-"""
-YOLOv8 Sürücü Kontrol Sistemi - Gerçek Zamanlı Kamera Tespiti
-==============================================================
-OpenCV ile webcam görüntüsü üzerinde eğitilmiş modeli çalıştırır.
-Sınıflar: Open Eye, Closed Eye, Cigarette, Phone, Seatbelt
-"""
-
 import os
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 

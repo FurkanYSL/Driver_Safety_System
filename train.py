@@ -1,11 +1,3 @@
-"""
-YOLOv8 Sürücü Kontrol Sistemi - Model Eğitimi
-=============================================
-Bu script YOLOv8 kullanarak sürücü davranışı tespiti için model eğitir.
-Sınıflar: Open Eye, Closed Eye, Cigarette, Phone, Seatbelt
-"""
-
-# OpenMP libiomp5md.dll çakışmasını önle (NumPy/MKL ile)
 import os
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 
